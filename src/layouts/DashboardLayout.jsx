@@ -6,7 +6,7 @@ export default function DashboardLayout() {
     <div className="min-h-screen bg-slate-50 dark:bg-slate-950">
       <div className="lg:flex">
         <Sidebar />
-        <main className="min-w-0 flex-1 p-4 lg:p-8">
+        <main className="min-w-0 flex-1 px-4 py-5 sm:px-6 lg:p-8">
           <Outlet />
         </main>
       </div>

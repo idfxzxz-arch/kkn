@@ -118,12 +118,12 @@ export default function DashboardCrud({ type }) {
 
   return (
     <div>
-      <div className="flex flex-wrap items-center justify-between gap-4">
-        <div>
+      <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+        <div className="min-w-0">
           <p className="text-sm font-bold uppercase text-village-600 dark:text-village-100">Dashboard</p>
-          <h1 className="mt-2 text-3xl font-black text-slate-950 dark:text-white">{meta.title}</h1>
+          <h1 className="mt-2 text-2xl font-black text-slate-950 dark:text-white sm:text-3xl">{meta.title}</h1>
         </div>
-        <button type="button" onClick={openCreate} className="inline-flex items-center gap-2 rounded-lg bg-village-600 px-4 py-3 text-sm font-bold text-white hover:bg-village-700">
+        <button type="button" onClick={openCreate} className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-village-600 px-4 py-3 text-sm font-bold text-white hover:bg-village-700 sm:w-auto">
           <Plus className="h-4 w-4" /> Tambah Data
         </button>
       </div>

@@ -24,16 +24,16 @@ export default function DashboardHome() {
   return (
     <div>
       <p className="text-sm font-bold uppercase text-village-600 dark:text-village-100">Dashboard</p>
-      <h1 className="mt-2 text-3xl font-black text-slate-950 dark:text-white">Ringkasan Website Desa Sukamaju</h1>
-      <div className="mt-6 grid gap-4 sm:grid-cols-2 xl:grid-cols-5">
+      <h1 className="mt-2 text-2xl font-black text-slate-950 dark:text-white sm:text-3xl">Ringkasan Website Desa Sukamaju</h1>
+      <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:gap-4 xl:grid-cols-5">
         {stats.map((stat) => <StatCard key={stat.label} {...stat} />)}
       </div>
       <div className="mt-8">
-        <h2 className="mb-4 text-xl font-black text-slate-950 dark:text-white">Data Kegiatan Terbaru</h2>
+        <h2 className="mb-4 text-lg font-black text-slate-950 dark:text-white sm:text-xl">Data Kegiatan Terbaru</h2>
         <DataTable columns={[{ key: 'title', label: 'Judul' }, { key: 'category', label: 'Kategori' }, { key: 'date', label: 'Tanggal' }]} rows={activities.slice(0, 5)} showActions={false} />
       </div>
       <div className="mt-8">
-        <h2 className="mb-4 text-xl font-black text-slate-950 dark:text-white">Video Dokumentasi Terbaru</h2>
+        <h2 className="mb-4 text-lg font-black text-slate-950 dark:text-white sm:text-xl">Video Dokumentasi Terbaru</h2>
         <div className="grid gap-5 xl:grid-cols-2">
           {videos.slice(0, 2).map((video) => <VideoCard key={video.id} video={video} onPreview={setPreviewVideo} />)}
         </div>

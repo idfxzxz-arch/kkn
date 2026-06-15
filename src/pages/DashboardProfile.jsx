@@ -15,9 +15,9 @@ export default function DashboardProfile() {
   return (
     <div>
       <p className="text-sm font-bold uppercase text-village-600 dark:text-village-100">Dashboard</p>
-      <h1 className="mt-2 text-3xl font-black text-slate-950 dark:text-white">Kelola Profil Desa</h1>
+      <h1 className="mt-2 text-2xl font-black text-slate-950 dark:text-white sm:text-3xl">Kelola Profil Desa</h1>
       {toast && <div className="mt-5 rounded-lg bg-village-100 px-4 py-3 text-sm font-semibold text-village-700 dark:bg-village-900 dark:text-village-100">{toast}</div>}
-      <form onSubmit={handleSubmit} className="mt-6 grid gap-4 rounded-lg bg-white p-6 shadow-sm dark:bg-slate-900">
+      <form onSubmit={handleSubmit} className="mt-6 grid gap-4 rounded-lg bg-white p-4 shadow-sm dark:bg-slate-900 sm:p-6">
         <FormInput label="Nama Desa" value={profile.name} onChange={(event) => setProfile({ ...profile, name: event.target.value })} required />
         <FormInput label="Tagline" value={profile.tagline} onChange={(event) => setProfile({ ...profile, tagline: event.target.value })} required />
         <FormInput label="Sejarah Desa" as="textarea" rows="4" value={profile.history} onChange={(event) => setProfile({ ...profile, history: event.target.value })} required />
